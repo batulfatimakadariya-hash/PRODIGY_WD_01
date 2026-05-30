@@ -1,0 +1,129 @@
+/* Reset Default Styles */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Smooth Scroll */
+html{
+  scroll-behavior: smooth;
+}
+
+/* Body */
+body{
+  line-height: 1.6;
+}
+
+/* Navigation Bar */
+#navbar{
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 40px;
+
+  background: transparent;
+
+  transition: 0.3s ease;
+
+  z-index: 1000;
+}
+
+/* Navbar After Scroll */
+#navbar.scrolled{
+  background-color: #222;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Logo */
+.logo{
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Navigation Menu */
+.nav-menu{
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+/* Navigation Links */
+.nav-menu li a{
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+
+  padding: 8px 14px;
+
+  border-radius: 5px;
+
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+.nav-menu li a:hover{
+  background-color: #00bcd4;
+  color: white;
+}
+
+/* Sections */
+.section{
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  padding: 20px;
+}
+
+/* Home Section */
+.home{
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  color: white;
+}
+
+/* About Section */
+.about{
+  background-color: #f4f4f4;
+}
+
+/* Services Section */
+.services{
+  background-color: #e8f5e9;
+}
+
+/* Contact Section */
+.contact{
+  background-color: #fff3e0;
+}
+
+/* Headings */
+h1{
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+h2{
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+/* Paragraph */
+p{
+  font-size: 20px;
+  max-width: 700px;
+}
